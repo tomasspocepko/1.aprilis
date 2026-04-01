@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pārsteigums!</title>
+    <meta name="description" content="Īpašs pārsteigums tev.">
+    
+    <!-- Modern Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Confetti Library for animations -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <!-- Animated background gradients -->
+    <div class="background-blobs">
+        <div class="blob shape1"></div>
+        <div class="blob shape2"></div>
+        <div class="blob shape3"></div>
+    </div>
+    
+    <!-- Main content container -->
+    <main class="card-container" id="greeting-card">
+        <div class="glass-card">
+            <h1 class="title">Tev ir jauns ziņojums!</h1>
+            <p class="subtitle" id="message">Kāds tev ir sagatavojis īpašu pārsteigumu. Esi gatavs?</p>
+            <button id="reveal-btn" class="glow-btn">Atvērt dāvanu</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
